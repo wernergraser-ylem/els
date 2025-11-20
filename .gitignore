@@ -1,0 +1,9 @@
+# Essentials
+node_modules/
+dist/
+build/
+.env
+*.log
+*.tar.gz
+orchestrator/state/
+.DS_Store

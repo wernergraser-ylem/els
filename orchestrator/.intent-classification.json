@@ -1,0 +1,185 @@
+{
+  "timestamp": "2025-11-20T09:00:01.615Z",
+  "steps": [
+    {
+      "name": "Project Detection",
+      "status": "SUCCESS",
+      "data": {
+        "timestamp": "2025-11-20T09:00:03.183Z",
+        "detectedProject": "ELS",
+        "confidence": 100,
+        "score": 3,
+        "matchedKeywords": [
+          "error",
+          "qdrant",
+          "similarity"
+        ],
+        "allScores": {
+          "ELS": {
+            "score": 3,
+            "matchedKeywords": [
+              "error",
+              "qdrant",
+              "similarity"
+            ],
+            "percentage": 16
+          },
+          "VIA": {
+            "score": 0,
+            "matchedKeywords": [],
+            "percentage": 0
+          },
+          "Shopware": {
+            "score": 0,
+            "matchedKeywords": [],
+            "percentage": 0
+          },
+          "Contao": {
+            "score": 0,
+            "matchedKeywords": [],
+            "percentage": 0
+          }
+        },
+        "status": "HIGH_CONFIDENCE"
+      }
+    },
+    {
+      "name": "Intent Classification",
+      "status": "SUCCESS",
+      "data": {
+        "type": "BUG",
+        "confidence": 0.95,
+        "score": 1,
+        "keywords": [
+          "continue",
+          "working",
+          "project"
+        ],
+        "matchedKeywords": [
+          "working"
+        ],
+        "responseMode": "DEBUG",
+        "noCode": false,
+        "description": "User reporting error",
+        "timestamp": "2025-11-20T09:00:03.183Z",
+        "allScores": {
+          "BRAINSTORMING": {
+            "score": 0,
+            "matchedKeywords": []
+          },
+          "BUG": {
+            "score": 1,
+            "matchedKeywords": [
+              "working"
+            ]
+          },
+          "CODE": {
+            "score": 0,
+            "matchedKeywords": []
+          },
+          "LEARN": {
+            "score": 0,
+            "matchedKeywords": []
+          },
+          "QUESTION": {
+            "score": 0,
+            "matchedKeywords": []
+          }
+        }
+      }
+    }
+  ],
+  "project": "ELS",
+  "projectConfidence": 100,
+  "intent": "BUG",
+  "intentConfidence": 0.95,
+  "responseMode": "DEBUG",
+  "noCode": false,
+  "previousContext": {
+    "filesLoaded": 22,
+    "contextSize": 389528,
+    "lastUpdate": "2025-11-20T08:30:05.326Z"
+  },
+  "codeScan": {
+    "totalFiles": 474,
+    "recentFiles": 12,
+    "gitBranch": "main",
+    "gitUncommitted": 204,
+    "errorCount": 3,
+    "dependenciesOk": false
+  },
+  "sessionAnalysis": {
+    "similarity": 1,
+    "isNew": false,
+    "predictions": {
+      "likelyProblems": [
+        {
+          "rank": 1,
+          "message": "ERROR: Column 'company' not found in table 'users'",
+          "probability": 1,
+          "suggestedFix": "Apply fix from last session (worked before!)"
+        },
+        {
+          "rank": 2,
+          "message": "ERROR: Cannot find module ErrorCaptureService  ",
+          "probability": 1,
+          "suggestedFix": "Apply fix from last session (worked before!)"
+        },
+        {
+          "rank": 3,
+          "message": "ERROR: Database connection timeout",
+          "probability": 1,
+          "suggestedFix": "Apply fix from last session (worked before!)"
+        }
+      ],
+      "recommendedActions": [
+        "2. Edit: /ELS-ACTIVE-CONTEXT.md, /PHASE-1-COMPLETION-REPORT.md, /PHASE-2-COMPLETION-REPORT.md, /PHASE-2-SESSION-MANAGER-COMPLETION-REPORT.md, /PHASE-3-CODE-SCANNER-COMPLETION-REPORT.md",
+        "3. Watch for: ERROR: Column 'company' not found in table 'users'; ERROR: Cannot find module ErrorCaptureService  ; ERROR: Database connection timeout"
+      ],
+      "confidence": 1
+    }
+  },
+  "errorEmbeddings": {
+    "count": 3,
+    "vectorSize": 300,
+    "sampleEmbedding": {
+      "text": "ERROR: Column 'company' not found in table 'users'",
+      "tokensCount": 8
+    }
+  },
+  "prediction": {
+    "likelihood": 0.6462052175287993,
+    "predictions": [
+      {
+        "type": "POSSIBLE_ERROR",
+        "severity": "HOCH",
+        "emoji": "📌",
+        "title": "ACHTUNG: Möglicher Fehler erkannt",
+        "details": "Pattern ähnelt bekanntem Fehler",
+        "probability": 0.6462052175287993
+      },
+      {
+        "type": "PREVENTION",
+        "severity": "INFO",
+        "emoji": "💡",
+        "title": "Präventions-Tipp",
+        "suggestion": "Laufe npm test vor Commit",
+        "reason": "Verhindert 80% aller Fehler"
+      }
+    ],
+    "actions": [
+      "1. 🔍 Review letzte Änderungen",
+      "2. 🧪 Teste deine Änderungen",
+      "3. 📖 Check relevante Docs",
+      "4. 💾 Commit wenn ready"
+    ]
+  },
+  "recommendations": [
+    "🔍 Debug Mode: Let's find the root cause",
+    "📝 Check error logs",
+    "✅ Test solution before committing",
+    "🚀 ELS Focus: v1.0 completion in sight",
+    "🧠 Remember: ML patterns, vector DB, gamification",
+    "✅ All Phase 5 components should be live"
+  ]
+}

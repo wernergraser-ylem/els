@@ -1,0 +1,38 @@
+{
+  "timestamp": "2025-11-20T09:00:05.524Z",
+  "detectedProject": "ELS",
+  "confidence": 100,
+  "score": 3,
+  "matchedKeywords": [
+    "error",
+    "qdrant",
+    "similarity"
+  ],
+  "allScores": {
+    "ELS": {
+      "score": 3,
+      "matchedKeywords": [
+        "error",
+        "qdrant",
+        "similarity"
+      ],
+      "percentage": 16
+    },
+    "VIA": {
+      "score": 0,
+      "matchedKeywords": [],
+      "percentage": 0
+    },
+    "Shopware": {
+      "score": 0,
+      "matchedKeywords": [],
+      "percentage": 0
+    },
+    "Contao": {
+      "score": 0,
+      "matchedKeywords": [],
+      "percentage": 0
+    }
+  },
+  "status": "HIGH_CONFIDENCE"
+}
